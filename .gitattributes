@@ -1,0 +1,39 @@
+# Git attributes for MAC-Telnet
+
+# Set default line ending handling
+* text=auto
+
+# Windows batch files should always use CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Shell scripts should always use LF
+*.sh text eol=lf
+
+# Source files
+*.c text
+*.h text
+*.cpp text
+*.hpp text
+
+# Build files
+Makefile* text
+*.am text
+*.ac text
+*.in text
+CMakeLists.txt text
+*.cmake text
+
+# Documentation
+*.md text
+*.markdown text
+*.txt text
+
+# Binary files
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.a binary
+*.o binary
+*.obj binary

@@ -2,7 +2,7 @@
 [![Docker release](https://github.com/haakonnessjoen/MAC-Telnet/actions/workflows/docker.yaml/badge.svg)](https://github.com/haakonnessjoen/MAC-Telnet/actions/workflows/docker.yaml)
 [![License: GPL v2+](https://img.shields.io/badge/License-GPL_v2%2b-blue)](https://github.com/haakonnessjoen/MAC-Telnet/blob/master/LICENSE)
 
-# MAC-Telnet for Posix systems
+# MAC-Telnet for POSIX and Windows systems
 
 This project contains a set of console tools for connecting to and serving devices using the MikroTik RouterOS MAC-Telnet protocol. This is a proprietary network protocol used by MikroTik RouterOS devices to provide shell access to their devices even if the device is not configured with an ip address.
 
@@ -23,7 +23,16 @@ With the new EC-SRP authentication, the MAC-Telnet server now supports password 
 ## Installation
 
 > [!TIP]
-> If you only want the `mactelnet` client tools, and not the `mactelnetd` server when compiling from source, you can add the `--without-mactelnetd` flag to the `./configure` command before compiling.
+> If you only want the `mactelnet` client tools, and not the `mactelnetd` server when compiling from source, you can add the `--without-mactelnetd` flag to the `./configure` command before compiling (or `-DBUILD_MACTELNETD=OFF` for CMake on Windows).
+
+### Windows
+
+MAC-Telnet now supports Windows! See [BUILDING_WINDOWS.md](BUILDING_WINDOWS.md) for detailed build instructions.
+
+Quick start:
+1. Install CMake, OpenSSL, and Visual Studio (or MinGW)
+2. Run `build_windows.bat` in the source directory
+3. Executables will be in the `bin` directory
 
 ### Docker
 

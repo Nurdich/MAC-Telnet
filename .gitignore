@@ -39,3 +39,20 @@ src/.deps/
 src/config.h
 doc/mactelnetd.1
 .vscode/settings.json
+
+# Windows build artifacts
+*.exe
+*.dll
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.dir/
+build/
+bin/
+Debug/
+Release/
+x64/
+.vs/
